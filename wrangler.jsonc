@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "greenways-studio-platform",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-02",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {"enabled": true},
+  "vars": {
+    "HOPLITE_ORIGIN": "https://hestia-origin.example.invalid",
+    "TAP_URL": "https://tap.greenways.ai"
+  },
+  "r2_buckets": [
+    {"binding": "RELEASES", "bucket_name": "greenways-studio-releases"}
+  ],
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  }
+}

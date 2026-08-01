@@ -1,0 +1,2 @@
+UPLOAD_SECRET=replace-with-at-least-32-random-bytes
+ORIGIN_TOKEN=replace-with-hoplite-service-token

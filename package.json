@@ -1,0 +1,20 @@
+{
+  "name": "@greenways/studio-platform",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --test",
+    "verify": "npm run check && npm test"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20260801.1",
+    "typescript": "7.0.2",
+    "wrangler": "4.118.0"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "license": "EPL-2.0"
+}
